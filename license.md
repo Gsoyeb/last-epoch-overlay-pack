@@ -236,4 +236,4 @@ instead of running an old one.
 
 ---
 
-*last-epoch-overlay-pack · Updated 2026-12-21 · Shared under the MIT License*
+*last-epoch-overlay-pack · Updated 2026-12-22 · Shared under the MIT License*
